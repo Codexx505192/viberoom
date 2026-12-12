@@ -9,6 +9,7 @@ import {
 } from '@livekit/components-react';
 import '@livekit/components-styles';
 import styles from './video.module.css';
+import Link from 'next/link';
 
 function VideoChatContent() {
   const searchParams = useSearchParams();
@@ -99,6 +100,10 @@ function VideoChatContent() {
           >
             {loading ? 'Подключение...' : 'Войти в комнату'}
           </button>
+
+          <Link href='/' className={styles.lnk_v}>
+          на главную
+          </Link>
         </form>
       </div>
     );
