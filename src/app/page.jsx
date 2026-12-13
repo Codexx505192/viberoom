@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
+import Header from './components/Header/Header';
 
 export default function HomePage() {
   const [roomCode, setRoomCode] = useState('');
@@ -17,6 +18,7 @@ export default function HomePage() {
 
   return (
     <div className="page">
+        <Header/> 
       <main className="main">
         <section className="hero">
           <span className="badge">Быстрые встречи онлайн</span>
