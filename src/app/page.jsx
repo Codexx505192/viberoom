@@ -6,8 +6,8 @@ export default function Home() {
   return (
     <>
     <section>
-      <div className="container">
        <Header/>
+      <div className="container">
       </div>
     </section>
     </>

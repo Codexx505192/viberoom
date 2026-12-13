@@ -31,13 +31,37 @@ const [openModal, setOpenModal] = useState(false)
             check
             </Link>
 
-            <Link href='/pri' className="lnk_2">
+            <Link href='/privacy' className="lnk_2">
             privacy
             </Link>
           </ul>
             
          <div className="header_menu">
             <ul className={`header_lists ${openModal ?'active':''}`}>
+             <li className="header_lm">
+                <Link href="/" className="lnk_gp">
+                home
+                </Link>
+              </li>
+               
+              <li className="header_lm">
+                <Link href="/about" className="lnk_gp">
+                about
+                </Link>
+              </li>
+
+              <li className="header_lm">
+                <Link href="/check" className="lnk_gp">
+                check
+                </Link>
+              </li>
+
+              <li className="header_lm">
+                <Link href="/privacy" className="lnk_gp">
+                privacy
+                </Link>
+              </li>
+
               <li className="close" onClick={() => setOpenModal(false)}>
                 close
               </li>

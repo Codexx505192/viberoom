@@ -1,3 +1,4 @@
+import Header from '../components/Header/Header';
 import styles from './privacy.module.css';
 
 export const metadata = {
@@ -7,6 +8,7 @@ export const metadata = {
 export default function PrivacyPage() {
   return (
     <div className={styles.page}>
+      <Header/>
       <div className={styles.container}>
         <h1 className={styles.title}>Конфиденциальность и безопасность</h1>
         <p className={styles.updated}>Актуальная редакция правил сервиса VibeRoom</p>

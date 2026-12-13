@@ -29,8 +29,8 @@ export default function AboutPage() {
 
   return (
     <div className={styles.page}>
-      <div className={styles.container}>
         <Header/>
+      <div className={styles.container}>
         <h1 className={styles.title}>О сервисе VibeRoom</h1>
         <p className={styles.lead}>
           VibeRoom создан для быстрых и удобных онлайн-встреч без лишних шагов. Никаких сложных

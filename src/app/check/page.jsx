@@ -83,8 +83,8 @@ export default function CheckPage() {
 
   return (
     <div className={styles.page}>
-      <div className={styles.container}>
         <Header/>
+      <div className={styles.container}>
         <h1 className={styles.title}>Проверка камеры и звука</h1>
         <p className={styles.subtitle}>
           Убедитесь, что изображение и микрофон работают корректно перед входом в комнату.
